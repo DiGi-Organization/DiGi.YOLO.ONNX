@@ -28,7 +28,7 @@
 		<!-- The managed ONNX Runtime bindings only. The native execution provider - CPU, DirectML or
 		     CUDA - is a separate package that each deployed host declares for itself. -->
 		<PackageReference Include="Microsoft.ML.OnnxRuntime.Managed" Version="1.29.0" />
-		<PackageReference Include="System.Text.Json" Version="10.0.9" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 	</ItemGroup>
 
 	<ItemGroup>
